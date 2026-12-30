@@ -78,14 +78,14 @@ importers:
         specifier: ^1.1.0
         version: 1.1.0
       mongoose:
-        specifier: ^9.13.4
-        version: 9.13.4
+        specifier: ^9.13.5
+        version: 9.13.5
       mongoose-execution-time:
         specifier: ^1.0.2
         version: 1.1.1
       mongoose-unique-validator:
         specifier: ^5.0.1
-        version: 5.0.1(mongoose@9.13.4)
+        version: 5.0.1(mongoose@9.13.5)
       multer:
         specifier: ^2.5.0
         version: 2.5.0
@@ -919,8 +919,8 @@ packages:
     peerDependencies:
       mongoose: ^8.0.0
 
-  mongoose@9.13.4:
-    resolution: {integrity: sha512-i7SGOvBc6eFxO/aDwNH8LpxFDXqcYPsmcQYuZ65xvYW2n5HILHGjj9HRICzqa5S7eHN3aPdmY1dDP3feGMHGdw==}
+  mongoose@9.13.5:
+    resolution: {integrity: sha512-+ZuNeMomvOm5A2SkvHZMzk5nllyw9TCT3bcdzeZFkxOBVJGtKgfHQk5aEuRaYcaB4YMKTwFpaPOCrWFiD9f9xg==}
     engines: {node: '>=20.19.0'}
 
   mpath@0.9.0:
@@ -1962,14 +1962,14 @@ snapshots:
 
   mongoose-execution-time@1.1.1: {}
 
-  mongoose-unique-validator@5.0.1(mongoose@9.13.4):
+  mongoose-unique-validator@5.0.1(mongoose@9.13.5):
     dependencies:
       lodash.foreach: 4.5.0
       lodash.get: 4.4.2
       lodash.merge: 4.6.2
-      mongoose: 9.13.4
+      mongoose: 9.13.5
 
-  mongoose@9.13.4:
+  mongoose@9.13.5:
     dependencies:
       '@standard-schema/spec': 1.1.0
       kareem: 3.4.1
